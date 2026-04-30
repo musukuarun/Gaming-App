@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+@theme {
+  --font-sans: "Press Start 2P", ui-sans-serif, system-ui, sans-serif;
+  --color-neon-cyan: #0ff;
+  --color-neon-magenta: #f0f;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+  100% { transform: translate(0, 0); }
+}
+
+.animate-glitch {
+  animation: glitch 0.5s infinite;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Press Start 2P", monospace;
+}
